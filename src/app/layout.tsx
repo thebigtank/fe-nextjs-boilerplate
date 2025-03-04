@@ -1,18 +1,13 @@
 import type { Metadata } from "next";
-import { Poppins, Montserrat } from "next/font/google";
-import "./globals.css";
+import { Anton } from "next/font/google";
+import "./css/globals.css";
+import "./css/custom_fonts.css";
 import "./scss/main.scss"
 
-const poppins = Poppins({
-  variable: "--font-poppins",
+const anton = Anton({
+  variable: "--font-anton",
   subsets: ["latin"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
-});
-
-const montserrat = Montserrat({
-  variable: "--font-montserrat",
-  subsets: ["latin"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+  weight: ["400"],
 });
 
 export const metadata: Metadata = {
@@ -28,7 +23,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${montserrat.variable} ${poppins.variable} antialiased`}
+        className={`${anton.variable} antialiased`}
       >
         <header>This is the site header</header>
         <main>

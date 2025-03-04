@@ -2,8 +2,8 @@
 
 @mixin ratio($width, $height) {
 	position: relative;
-	max-width: rem($width);
-	max-height: rem($height);
+	max-width: rem-calc($width);
+	max-height: rem-calc($height);
 	font-size: 0;
 
 	&:after {
